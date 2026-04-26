@@ -1,0 +1,9 @@
+/* reset default vite styles */
+#root {
+  width: 100%;
+  max-width: 100%;
+  text-align: left;
+  border: none;
+  min-height: auto;
+  display: block;
+}
